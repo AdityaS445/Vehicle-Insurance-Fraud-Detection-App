@@ -177,7 +177,7 @@ The app has four sections: a single-claim risk assessment form, batch CSV scorin
 
 ## Author / Submission Info
 
-- **Name:** _add your name_
-- **Roll No.:** _add your roll number (also update the repo folder name `AIML-Project7-RollNo-XXXXX`)_
-- **Course / Batch:** _add course details_
-- **Submission date:** _add date_
+- **Name:** Aditya Singh
+- **Roll No.:** 2302220100187
+- **Course / Batch:** B.Tech CSE
+- **Submission date:** 10th Aug, 2026
