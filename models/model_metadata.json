@@ -1,0 +1,71 @@
+{
+  "recommended_model_name": "HistGradientBoosting (XGBoost/LightGBM unavailable in this offline environment)",
+  "needs_scaling": false,
+  "decision_threshold": 0.5618973024063836,
+  "flagged_rate_at_threshold": 0.0963035019455253,
+  "gbm_library": "sklearn_hgb",
+  "baseline_pr_auc": 0.05528534370946822,
+  "metrics_by_model": {
+    "Logistic Regression": {
+      "Accuracy": 0.6725032425421531,
+      "Precision": 0.08904109589041095,
+      "Recall": 0.5352941176470588,
+      "F1": 0.15268456375838926,
+      "ROC_AUC": 0.6625782227784731,
+      "PR_AUC": 0.12371446864639263
+    },
+    "Random Forest": {
+      "Accuracy": 0.9448767833981842,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0,
+      "ROC_AUC": 0.6500504663086923,
+      "PR_AUC": 0.13627099135542706
+    },
+    "HistGradientBoosting (XGBoost/LightGBM unavailable in this offline environment)": {
+      "Accuracy": 0.8002594033722439,
+      "Precision": 0.12583892617449666,
+      "Recall": 0.4411764705882353,
+      "F1": 0.195822454308094,
+      "ROC_AUC": 0.6528321692438127,
+      "PR_AUC": 0.14053645051173017
+    },
+    "HistGradientBoosting (XGBoost/LightGBM unavailable in this offline environment) (Tuned)": {
+      "Accuracy": 0.7866407263294423,
+      "Precision": 0.1126984126984127,
+      "Recall": 0.4176470588235294,
+      "F1": 0.1775,
+      "ROC_AUC": 0.6107866688198957,
+      "PR_AUC": 0.13388291124251356
+    }
+  },
+  "raw_numeric_columns": [
+    "Age",
+    "WeekOfMonth",
+    "WeekOfMonthClaimed",
+    "RepNumber",
+    "Deductible",
+    "DriverRating",
+    "Year"
+  ],
+  "engineered_numeric_columns": [
+    "vehicle_price_mid",
+    "claim_to_deductible_ratio",
+    "policy_tenure_proxy_days"
+  ],
+  "vehicle_price_mid_map": {
+    "less than 20000": 15000,
+    "20000 to 29000": 24500,
+    "30000 to 39000": 34500,
+    "40000 to 59000": 49500,
+    "60000 to 69000": 64500,
+    "more than 69000": 80000
+  },
+  "days_policy_accident_mid_map": {
+    "none": 0,
+    "1 to 7": 4,
+    "8 to 15": 11,
+    "15 to 30": 22,
+    "more than 30": 45
+  }
+}
